@@ -1,0 +1,9 @@
+config.py
+.env
+config.ini
+*.pem
+*.key
+*.crt
+__pycache__/
+*.pyc
+.idea/

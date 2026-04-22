@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope
+    xmlns:soapenv="http://www.w3.org/2003/05/soap-envelope"
+    xmlns:doc="http://example.com/document-service"
+    xmlns:xm="http://www.w3.org/2005/05/xmlmime">
+
+    <soapenv:Header/>
+
+    <soapenv:Body>
+        <doc:GenerateDocumentRequest>
+
+            <doc:DesignName>${design_name}</doc:DesignName>
+            <doc:OutputType>${output_type}</doc:OutputType>
+            <doc:OutputName>${output_name}</doc:OutputName>
+            <doc:PublishDirectory>${publish_directory}</doc:PublishDirectory>
+
+            <doc:MessageId>${message_id}</doc:MessageId>
+            <doc:Username>${username}</doc:Username>
+
+            <doc:InputData xm:contentType="application/xml">
+                ${input_data}
+            </doc:InputData>
+
+        </doc:GenerateDocumentRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
